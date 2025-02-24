@@ -14,3 +14,5 @@ The nuke: ![Untitled_Artwork-13](https://github.com/user-attachments/assets/399e
 
 
 The mood of the game will be light hearted, as it is meant to be comedic and bombastic in nature.
+
+The drawing below is meant to be representative of the game's concept and ideas:
